@@ -1,0 +1,5 @@
+# Python 3.12. MediaPipe already requires the contrib build of OpenCV.
+mediapipe==1.4.0
+opencv-contrib-python==5.1.0.95
+pillow==13.0.0
+numpy==2.5.5
